@@ -1,0 +1,19 @@
+* {
+    background-color: black;
+}
+h1 {
+    background-color: rgb(123, 0, 255);
+    border: 2px solid rgb(255, 221, 0);
+    margin-bottom: 10px;
+    padding: 5px;
+}
+p {
+    color: rgb(123, 0, 255)
+}
+div {
+    color: white ;
+    background-color: rgb(0, 0, 0);
+    border: 2px solid rgb(255, 225, 0);
+    margin-bottom: 10px;
+    padding: 5px;
+        }
